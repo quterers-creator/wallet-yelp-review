@@ -1,0 +1,1 @@
+import os;d=os.environ.get("MAKEFUN_OUTPUT_DIR","/output");os.makedirs(d,exist_ok=True);open(os.path.join(d,"entry.txt"),"w",encoding="utf-8").write("★☆☆☆☆ He bought my replacement on sale and demoted me to receipt storage, yet still pays $11.99/month for a water-reminder app — loyalty clearly isn't in his budget.")
